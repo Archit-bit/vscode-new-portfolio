@@ -1,0 +1,19 @@
+:root {
+  --bg: #282a36;
+  --panel: #2b2d3a;
+  --panel-light: #333648;
+  --text: #f8f8f2;
+  --muted: #a1a1b5;
+  --border: #3b3e53;
+  --pink: #ff79c6;
+  --green: #50fa7b;
+  --cyan: #8be9fd;
+  --purple: #bd93f9;
+  --yellow: #f1fa8c;
+  --orange: #ffb86c;
+}
+
+body {
+  font-size: 15px;
+  letter-spacing: 0.2px;
+}
